@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>árbol</title>
+<style>
+  body { margin: 0; background: #f4efe6; font-family: system-ui, sans-serif; color: #333; }
+  canvas { display: block; margin: 0 auto; }
+  .ctl { position: fixed; top: 12px; left: 12px; background: #fffaf2cc; padding: 10px 14px; border-radius: 6px; font-size: 13px; }
+  .ctl label { display: block; margin: 4px 0; }
+  .ctl input { vertical-align: middle; width: 120px; }
+  .ctl span { display: inline-block; width: 32px; text-align: right; }
+</style>
+</head>
+<body>
+<div class="ctl">
+  <label>ángulo <input id="ang" type="range" min="5" max="60" value="24"> <span></span></label>
+  <label>profundidad <input id="prof" type="range" min="1" max="13" value="10"> <span></span></label>
+  <label>acorte <input id="acorte" type="range" min="50" max="85" value="72"> <span></span></label>
+  <label>viento <input id="viento" type="range" min="-20" max="20" value="0"> <span></span></label>
+  <label>desorden <input id="desorden" type="range" min="0" max="100" value="15"> <span></span></label>
+  <button id="otro">otro árbol</button>
+</div>
+<canvas id="c"></canvas>
+<script src="arbol.js"></script>
+</body>
+</html>
