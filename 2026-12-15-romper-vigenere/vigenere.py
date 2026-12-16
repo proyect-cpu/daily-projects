@@ -81,6 +81,8 @@ def main():
         print("     python vigenere.py descifrar CLAVE < texto")
         print("     python vigenere.py romper [-v] < texto")
         return
+    # en windows stdin viene en cp1252 y las tildes se volvían "a", así que fuerzo utf-8
+    sys.stdin.reconfigure(encoding="utf-8")
     txt = sys.stdin.read()
     cmd = args[0]
     if cmd == "cifrar":
